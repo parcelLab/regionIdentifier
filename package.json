@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@parcellab/countryjs": "^1.1.1",
-    "axios": "^1.20.0"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
