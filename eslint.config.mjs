@@ -30,6 +30,7 @@ export default [
       ],
       'unicorn/import-style': 'off',
       'unicorn/no-array-for-each': 'off',
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
       'unicorn/no-for-each': 'off',
       'unicorn/no-await-expression-member': 'off',
       'unicorn/name-replacements': 'off',
